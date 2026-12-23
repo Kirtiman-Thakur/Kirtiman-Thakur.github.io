@@ -186,7 +186,7 @@ p{margin:0 0 1em}
 .work-item:last-child{border-bottom:1px solid var(--line)}
 .work-item:nth-child(even) .work-media{order:2}
 .work-media{
-  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm);
+  border-radius:var(--radius);overflow:hidden;margin:0;
 }
 .work-media img{aspect-ratio:16/10;object-fit:cover;object-position:top center;width:100%}
 .work-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
