@@ -241,6 +241,13 @@ p{margin:0 0 1em}
   font-family:var(--font-body);font-size:15px;color:var(--ink);transition:border-color .15s,box-shadow .15s;
 }
 .field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.field label .opt{text-transform:none;letter-spacing:0;font-weight:400;opacity:.85}
+.contact-form .hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.form-status{display:none;margin:14px 0 0;padding:12px 14px;border-radius:12px;font-family:var(--font-mono);font-size:12px;line-height:1.55;letter-spacing:.01em}
+.form-status.is-visible{display:block}
+.form-status.is-ok{background:var(--accent-soft);color:var(--accent-2)}
+.form-status.is-err{background:#FDECEC;color:#8A1C1C}
+.btn[disabled]{opacity:.7;cursor:progress;transform:none}
 .contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px}
 .contact-list{list-style:none;padding:0;margin:0;display:grid;gap:20px}
 .contact-list li{display:flex;gap:14px;align-items:flex-start}
